@@ -1,0 +1,10 @@
+node_modules
+# NOTE: this `ios` rule also strips packages/*/ios native sources — a trap we hit.
+# The exceptions below keep the custom module's native code tracked.
+ios
+android
+!packages/**/ios/
+!packages/**/android/
+.expo
+dist
+*.log

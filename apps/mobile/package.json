@@ -1,0 +1,21 @@
+{
+  "name": "@repro/mobile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "expo": "~57.0.11",
+    "expo-build-properties": "~57.0.0",
+    "expo-status-bar": "~3.0.0",
+    "match-activity": "workspace:*",
+    "react": "19.3.0",
+    "react-native": "0.86.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "typescript": "~5.9.0"
+  }
+}
