@@ -27,7 +27,9 @@ cd apps/mobile
 
 # ❌ EAS build (the bug): install the .ipa, open the app
 eas build --platform ios --profile repro
-# App shows:  MA(key)=false  isLoaded=false  hello=null
+# App shows:  MatchActivity registered: false   (isLoaded()=false  hello()=null)
+#   + the on-screen list of registered modules does NOT contain MatchActivity,
+#     while published Expo modules (ExpoModulesCore, …) ARE present.
 # => module absent from ExpoModulesProvider at runtime.
 
 # ✅ Local build (works): the module IS registered
